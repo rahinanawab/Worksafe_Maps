@@ -11,15 +11,8 @@ import java.util.Random;
 
 public class SelectWorksite extends BasePage {
 
-//    private final By popup = By.xpath("//button[normalize-space()='Start free trial']");
     private final By worksite = By.id("rc_select_0");
 private final By happyworksite = By.xpath("//div[contains(text(),'Happy')]");
-//    public void startfreetrial() throws InterruptedException {
-//        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(60));
-//        WebElement popupField = wait.until(ExpectedConditions.presenceOfElementLocated(popup));
-//        Thread.sleep(3000);
-//        popupField.click();
-//    }
 
     public void selectWorksites() throws InterruptedException {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(60));

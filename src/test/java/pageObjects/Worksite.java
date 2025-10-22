@@ -23,7 +23,8 @@ public class Worksite extends BasePage{
     private final By worksitenotification = By.xpath("//textarea[@placeholder='Worksite Notification Here']");
     private final By addnotificationbtn = By.xpath("//button[normalize-space()='Add Notification']");
     private final By closebtn = By.xpath("//button[@aria-label='Close']");
-
+    private final By circlemap = By.xpath("//div[@class='_PolyCard_1fzsm_250']//div[1]");
+    private final By addbtn = By.xpath("//button[normalize-space()='Add Worksite']");
     private final Random random = new Random();
 
     private String getRandomString(int length) {
@@ -93,9 +94,7 @@ public class Worksite extends BasePage{
             Thread.sleep(1000);
         }
         driver.findElement(speedlimit).clear();
-        driver.findElement(speedlimit).sendKeys("15");
-        Thread.sleep(500);
-
+        driver.findElement(speedlimit).sendKeys(".0");
         driver.findElement(description).sendKeys(getRandomString(6));
         driver.findElement(notification).click();
         driver.findElement(worksitenotification).sendKeys(getRandomString(6));
@@ -103,6 +102,9 @@ public class Worksite extends BasePage{
         Thread.sleep(500);
 
         driver.findElement(closebtn).click();
+        driver.findElement(circlemap).click();
+        driver.findElement(addbtn).click();
+
 
     }
 

@@ -4,7 +4,7 @@ import org.testng.annotations.Test;
 import pageObjects.Asset;
 
 public class AssetTest extends BaseTest {
-    @Test(priority = 10, dependsOnMethods = "TestCases.LoginTest.testLogin")
+    @Test(priority = 11, dependsOnMethods = "TestCases.LoginTest.testLogin")
     public void assets() throws InterruptedException {
         asset = new Asset();
         asset.setassettab();

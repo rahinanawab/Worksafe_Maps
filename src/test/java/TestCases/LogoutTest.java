@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 import pageObjects.Logout;
 
 public class LogoutTest extends BaseTest {
-        @Test(priority = 14, dependsOnMethods = "TestCases.LoginTest.testLogin")
+        @Test(priority = 15, dependsOnMethods = "TestCases.LoginTest.testLogin")
         public void testLogout() throws InterruptedException {
             logout = new Logout();
             logout.logout();
