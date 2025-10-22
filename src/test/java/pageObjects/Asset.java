@@ -16,7 +16,7 @@ import java.util.Set;
 public class Asset extends BasePage{
 
 //    private final By assettab = By.xpath("//*[@aria-describedby='«rf»']");
-private final By assettab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(7)");
+private final By assettab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(8)");
     private final By createAssetButton = By.xpath("//div[@class='_TabHeader_1vq1m_12']//div/button[3]");
     private final By assettype = By.id("rc_select_1");
     private final By department = By.id("rc_select_2");

@@ -10,7 +10,7 @@ import java.util.Random;
 
 public class Company extends BasePage {
 //    private final By companytab = By.xpath("//*[@aria-describedby='«r7»']");
-private final By companytab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(3)");
+private final By companytab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(4)");
  private final By buystorageButton = By.xpath("//button[normalize-space()='Buy Storage']");
     private final By purchaseStorage = By.xpath("//div[@class='ant-drawer-body']//div//div[@class='ant-select ant-select-outlined css-nxgixn ant-select-single ant-select-show-arrow']");
     private final By storageButton = By.xpath("//div[@class='_FooterContainer_15gea_283']//button[2]");

@@ -13,7 +13,7 @@ import java.util.Random;
 
 public class Alert extends BasePage {
 //    private final By alerttab = By.xpath("//*[@aria-describedby='«rd»']");
-private final By alerttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(6)");
+private final By alerttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(7)");
     private final By createAlertButton = By.xpath("//div[@class='_TabHeader_1vq1m_12']//div/button[3]");
     private final By title = By.xpath("//input[@placeholder='Enter Title']");
     private final By threatlevel = By.id("rc_select_1");

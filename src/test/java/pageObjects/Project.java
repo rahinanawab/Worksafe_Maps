@@ -12,7 +12,7 @@ import java.util.*;
 
 public class Project extends BasePage {
 //    private final By projecttab = By.xpath("//*[@aria-describedby='«rh»']");
-private final By projecttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(8)");
+private final By projecttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(9)");
     private final By createProjectButton = By.xpath("//div[@class='_TabHeader_1vq1m_12']//div/button[3]");
     private final By projectname = By.xpath("//input[@placeholder='Enter Project Name']");
     private final By department = By.id("rc_select_1");

@@ -6,7 +6,7 @@ import java.time.Duration;
 
 public class Payment extends BasePage{
 //    private final By paymenttab = By.xpath("//div[@class='_MainSidecontainer_dyg2d_1']//div[@class='_NavigationIcon_dyg2d_23'][4]");
-private final By paymenttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(4)");
+private final By paymenttab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(5)");
 
 
     public void payment() throws InterruptedException {

@@ -8,7 +8,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 
 public class Users extends BasePage{
-    private final By userstab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(2)");
+    private final By userstab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(3)");
     private final By searchemailField = By.xpath("//input[@placeholder='Search user']");
 
 

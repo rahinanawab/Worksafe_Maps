@@ -12,7 +12,7 @@ import java.time.Duration;
 
 public class Team extends BasePage {
 //    private final By addteamtab = By.xpath("//*[@aria-describedby='«r5»']");
-    private final By addteamtab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(1)");
+    private final By addteamtab = By.cssSelector("div[class='_sideBarScroller_123ft_14'] div:nth-child(2)");
     private final By addmember = By.xpath("//div[@class='ant-dropdown-trigger']//*[name()='svg']");
     private final By member = By.xpath("//div[contains(text(),'Add member')]");
     private final By firstname = By.xpath("//input[@placeholder='Enter first name']");
@@ -25,9 +25,6 @@ public class Team extends BasePage {
     private final By manager = By.id("rc_select_2");
     private final By adduserbutton = By.xpath("//button[normalize-space()='Add user']");
     private final By search = By.xpath("//input[@placeholder='Search team']");
-
-
-
     private final By removeteam = By.xpath("(//tr[contains(@class,'ant-table-row')][1]/td[3]//p)[1]");
     private final By selectCheckboxes = By.cssSelector("input.ant-checkbox-input");
     private final By removeButton = By.xpath("//button[normalize-space()='Remove user']");

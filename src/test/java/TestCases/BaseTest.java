@@ -6,6 +6,7 @@ import pageObjects.*;
 
 public class BaseTest {
     protected Login loginPage;
+    protected Worksite worksite;
     protected SelectWorksite selectWorksite;
     protected Filter filter;
     protected Team team;
@@ -25,6 +26,7 @@ public class BaseTest {
         BasePage.initializeDriver();
         loginPage = new Login();
         selectWorksite = new SelectWorksite();
+        worksite = new Worksite();
         filter = new Filter();
         team = new Team();
         users = new Users();
@@ -38,8 +40,8 @@ public class BaseTest {
         workorder = new Workorder();
         logout = new Logout();
     }
-    @AfterSuite
-    public void tearDownSuite() {
-        BasePage.quitDriver();
-    }
+//    @AfterSuite
+//    public void tearDownSuite() {
+//        BasePage.quitDriver();
+//    }
 }
