@@ -1,10 +1,10 @@
-# WorkSafe
+# WorkSafe Maps
 
 # 🦺 Smart Construction Safety & Worksite Management
 
 **Protect workers, monitor worksites, and respond to emergencies with confidence.**
 
-WorkSafe is a comprehensive construction safety management platform designed to help organizations create safer workplaces, reduce operational risks, and maintain regulatory compliance. The system enables companies to manage worksites, workers, assets, projects, safety zones, and emergency operations from a centralized web and mobile platform with real-time monitoring and AI-powered insights.
+WorkSafe Maps is a comprehensive construction safety management platform designed to help organizations create safer workplaces, reduce operational risks, and maintain regulatory compliance. The system enables companies to manage worksites, workers, assets, projects, safety zones, and emergency operations from a centralized web and mobile platform with real-time monitoring and AI-powered insights.
 
 ## ✨ Features
 
