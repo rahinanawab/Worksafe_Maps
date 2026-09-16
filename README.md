@@ -116,7 +116,7 @@ Download **Worksafe Maps** from the App Store:
 
 Download **Worksafe Maps** from the Play Store:
 
-▶️ **Pay Store:** https://play.google.com/store/apps/details?id=com.worksafemaps.workerapp
+▶️ **Play Store:** https://play.google.com/store/apps/details?id=com.worksafemaps.workerapp
 
 ---
 
